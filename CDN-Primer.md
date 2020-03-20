@@ -1,4 +1,4 @@
-Azure has a number of ways to host your Web Applications and Content.  The Azure Content Delivery Network (CDN) service provides added capabilitiy that allows you thru one of 3 CDN Providers (Microsoft, Verizon, Akamai):
+CDNs have 4 basic capabilites:
 * Cache Static File Content (JS, CSS, Images, Videos, Files, etc..) 
 * Cache Web Page Content **Warning read: Caching Dynamic Content** 
 * Dynamic Site Acceleration (DSA):  Make a consistent global experience for your website utilizing the CDN Provider's network 
