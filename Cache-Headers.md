@@ -1,4 +1,4 @@
-The primary header that controls whether or not a CDN, the client, or both will cache a specific resource is called **cache-control**.  It has 2 primary attribute:
+CDNs make decisions (and so do clients) on cacheability based on the Response header from the Origin.  The primary header that controls whether or not a CDN, the client, or both will cache a specific resource is called **cache-control**.  It has 2 primary attribute:
 * public or private or no-cache or no-store: This is the cache policy
   * public - This is full cacheable, at the CDN and the client
   * private - Only cacheable at the client.  
