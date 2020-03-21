@@ -20,3 +20,11 @@ If your content is hosted in a website that is running (SharePoint, WordPress, N
 
 **WARNING** - Caching Dynamic Content could mean you cache things like Cookies and response Headers.  If you website uses any kind of Authentication that originates server side with Response Headers and Cookies, it's very likely caching those pages would cache the first person to hit the page.  Turning on Caching for an existing Dynamic Site requires a significant amount of investigation before preceding.  
 
+## On Azure, we provide choice of 3 Providers thru the Azure Content Delivery Service:
+
+Provider|[Static/Web Page Content](https://docs.microsoft.com/en-us/azure/cdn/cdn-optimization-overview#general-web-delivery)|[Dynamic Site Acceleration](https://docs.microsoft.com/en-us/azure/cdn/cdn-dynamic-site-acceleration)|Web Application Firewall
+--------|-----------------------|-------------------------|------------------------
+Microsoft|Azure CDN Profile - Standard Microsoft: General web delivery|[Azure Front Door](https://docs.microsoft.com/en-us/azure/frontdoor/front-door-overview)|[Azure Web Application Firewall on Azure Front Door](https://docs.microsoft.com/en-us/azure/web-application-firewall/afds/afds-overview)|
+Verizon (Standard)|Azure CDN Profile - Standard Verizon : General web delivery|Azure CDN Profile - Standard Verizon : Dynamic site acceleration|N/A|
+Verizon (Premium)|Azure CDN Profile - Premium Verizon : General web delivery|Azure CDN Profile - Premium Verizon : Dynamic site acceleration|N/A|
+Akamai|Azure CDN Profile - Standard Akamai: General web delivery|Azure CDN Profile - Dynamic site acceleration|N/A|
