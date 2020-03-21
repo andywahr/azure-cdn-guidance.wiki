@@ -1,6 +1,6 @@
 When setting up a CDN, for Static Content like CSS and JS or for Dynamic Content thru DSA, there is always the need to verify your caching rules.  Each of the three Providers (Microsoft, Verizon, Azure), have a different way you can get the basic information of was it serving from cache or the origin.  
 
-First thing to check is your [cache headers](https://github.com/andywahr/azure-cdn-guidance/wiki/cache_headers)
+First thing to check is your [cache headers](https://github.com/andywahr/azure-cdn-guidance/wiki/cache-headers)
 
 They all involve reading special Response Headers and generally looking for TCP_HIT as one of their values.  Verizon and Akamai have a lot of detailed headers you can request, but require you to decorate your requests for a special Request Header.  Detail is below.
 
